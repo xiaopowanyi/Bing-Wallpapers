@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2026-11-21 陶瓦屋顶下的梦|2026-11-20 在峡湾中大快朵颐|2026-11-19 思想在此成形|
+|2026-11-22 海浪间的庇护所|2026-11-21 陶瓦屋顶下的梦|2026-11-20 在峡湾中大快朵颐|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2026/11/20261121_陶瓦屋顶下的梦.jpg" width="300"> | <img src="Basics/2026/11/20261120_在峡湾中大快朵颐.jpg" width="300"> | <img src="Basics/2026/11/20261119_思想在此成形.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261121_陶瓦屋顶下的梦.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261120_在峡湾中大快朵颐.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261119_思想在此成形.jpg)**|
+| <img src="Basics/2026/11/20261122_海浪间的庇护所.jpg" width="300"> | <img src="Basics/2026/11/20261121_陶瓦屋顶下的梦.jpg" width="300"> | <img src="Basics/2026/11/20261120_在峡湾中大快朵颐.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261122_海浪间的庇护所.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261121_陶瓦屋顶下的梦.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261120_在峡湾中大快朵颐.jpg)**|
 
 <!-- gallery_end -->
 
