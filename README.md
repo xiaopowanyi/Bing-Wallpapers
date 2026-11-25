@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2026-11-24 秋日的保护色|2026-11-23 自然中的几何之美|2026-11-22 海浪间的庇护所|
+|2026-11-25 美国西南部的一场雪|2026-11-24 秋日的保护色|2026-11-23 自然中的几何之美|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2026/11/20261124_秋日的保护色.jpg" width="300"> | <img src="Basics/2026/11/20261123_自然中的几何之美.jpg" width="300"> | <img src="Basics/2026/11/20261122_海浪间的庇护所.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261124_秋日的保护色.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261123_自然中的几何之美.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261122_海浪间的庇护所.jpg)**|
+| <img src="Basics/2026/11/20261125_美国西南部的一场雪.jpg" width="300"> | <img src="Basics/2026/11/20261124_秋日的保护色.jpg" width="300"> | <img src="Basics/2026/11/20261123_自然中的几何之美.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261125_美国西南部的一场雪.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261124_秋日的保护色.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261123_自然中的几何之美.jpg)**|
 
 <!-- gallery_end -->
 
