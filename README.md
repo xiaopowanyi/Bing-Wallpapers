@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2026-11-28 跨越时光的桥梁|2026-11-27 灰金交织的峡谷|2026-11-26 彩虹落下的地方|
+|2026-11-29 掠过海面|2026-11-28 跨越时光的桥梁|2026-11-27 灰金交织的峡谷|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2026/11/20261128_跨越时光的桥梁.jpg" width="300"> | <img src="Basics/2026/11/20261127_灰金交织的峡谷.jpg" width="300"> | <img src="Basics/2026/11/20261126_彩虹落下的地方.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261128_跨越时光的桥梁.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261127_灰金交织的峡谷.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261126_彩虹落下的地方.jpg)**|
+| <img src="Basics/2026/11/20261129_掠过海面.jpg" width="300"> | <img src="Basics/2026/11/20261128_跨越时光的桥梁.jpg" width="300"> | <img src="Basics/2026/11/20261127_灰金交织的峡谷.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261129_掠过海面.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261128_跨越时光的桥梁.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/11/20261127_灰金交织的峡谷.jpg)**|
 
 <!-- gallery_end -->
 
