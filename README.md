@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2026-12-04 让野外的斑点身影长存|2026-12-03 扎根历史|2026-12-02 瓦莱塔的黎明|
+|2026-12-05 水岸边的生命|2026-12-04 让野外的斑点身影长存|2026-12-03 扎根历史|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2026/12/20261204_让野外的斑点身影长存.jpg" width="300"> | <img src="Basics/2026/12/20261203_扎根历史.jpg" width="300"> | <img src="Basics/2026/12/20261202_瓦莱塔的黎明.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261204_让野外的斑点身影长存.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261203_扎根历史.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261202_瓦莱塔的黎明.jpg)**|
+| <img src="Basics/2026/12/20261205_水岸边的生命.jpg" width="300"> | <img src="Basics/2026/12/20261204_让野外的斑点身影长存.jpg" width="300"> | <img src="Basics/2026/12/20261203_扎根历史.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261205_水岸边的生命.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261204_让野外的斑点身影长存.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261203_扎根历史.jpg)**|
 
 <!-- gallery_end -->
 
