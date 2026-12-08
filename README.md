@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2026-12-07 冬日的静谧雪境|2026-12-06 童话般的全景|2026-12-05 水岸边的生命|
+|2026-12-08 北极光之舞|2026-12-07 冬日的静谧雪境|2026-12-06 童话般的全景|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2026/12/20261207_冬日的静谧雪境.jpg" width="300"> | <img src="Basics/2026/12/20261206_童话般的全景.jpg" width="300"> | <img src="Basics/2026/12/20261205_水岸边的生命.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261207_冬日的静谧雪境.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261206_童话般的全景.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261205_水岸边的生命.jpg)**|
+| <img src="Basics/2026/12/20261208_北极光之舞.jpg" width="300"> | <img src="Basics/2026/12/20261207_冬日的静谧雪境.jpg" width="300"> | <img src="Basics/2026/12/20261206_童话般的全景.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261208_北极光之舞.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261207_冬日的静谧雪境.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261206_童话般的全景.jpg)**|
 
 <!-- gallery_end -->
 
