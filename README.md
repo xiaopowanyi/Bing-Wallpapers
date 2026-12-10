@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2026-12-09 历史的金色光芒|2026-12-08 北极光之舞|2026-12-07 冬日的静谧雪境|
+|2026-12-10 荒野的呼吸|2026-12-09 历史的金色光芒|2026-12-08 北极光之舞|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2026/12/20261209_历史的金色光芒.jpg" width="300"> | <img src="Basics/2026/12/20261208_北极光之舞.jpg" width="300"> | <img src="Basics/2026/12/20261207_冬日的静谧雪境.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261209_历史的金色光芒.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261208_北极光之舞.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261207_冬日的静谧雪境.jpg)**|
+| <img src="Basics/2026/12/20261210_荒野的呼吸.jpg" width="300"> | <img src="Basics/2026/12/20261209_历史的金色光芒.jpg" width="300"> | <img src="Basics/2026/12/20261208_北极光之舞.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261210_荒野的呼吸.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261209_历史的金色光芒.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261208_北极光之舞.jpg)**|
 
 <!-- gallery_end -->
 
