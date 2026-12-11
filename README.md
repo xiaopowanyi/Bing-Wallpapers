@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2026-12-11 礼赞大自然的巨人|2026-12-10 荒野的呼吸|2026-12-09 历史的金色光芒|
+|2026-12-12 礼赞节日宠儿|2026-12-11 礼赞大自然的巨人|2026-12-10 荒野的呼吸|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2026/12/20261211_礼赞大自然的巨人.jpg" width="300"> | <img src="Basics/2026/12/20261210_荒野的呼吸.jpg" width="300"> | <img src="Basics/2026/12/20261209_历史的金色光芒.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261211_礼赞大自然的巨人.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261210_荒野的呼吸.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261209_历史的金色光芒.jpg)**|
+| <img src="Basics/2026/12/20261212_礼赞节日宠儿.jpg" width="300"> | <img src="Basics/2026/12/20261211_礼赞大自然的巨人.jpg" width="300"> | <img src="Basics/2026/12/20261210_荒野的呼吸.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261212_礼赞节日宠儿.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261211_礼赞大自然的巨人.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261210_荒野的呼吸.jpg)**|
 
 <!-- gallery_end -->
 
