@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2026-12-13 身形虽小强健坚韧|2026-12-12 礼赞节日宠儿|2026-12-11 礼赞大自然的巨人|
+|2026-12-14 观鸟爱好者集合|2026-12-13 身形虽小强健坚韧|2026-12-12 礼赞节日宠儿|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2026/12/20261213_身形虽小强健坚韧.jpg" width="300"> | <img src="Basics/2026/12/20261212_礼赞节日宠儿.jpg" width="300"> | <img src="Basics/2026/12/20261211_礼赞大自然的巨人.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261213_身形虽小强健坚韧.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261212_礼赞节日宠儿.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261211_礼赞大自然的巨人.jpg)**|
+| <img src="Basics/2026/12/20261214_观鸟爱好者集合.jpg" width="300"> | <img src="Basics/2026/12/20261213_身形虽小强健坚韧.jpg" width="300"> | <img src="Basics/2026/12/20261212_礼赞节日宠儿.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261214_观鸟爱好者集合.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261213_身形虽小强健坚韧.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261212_礼赞节日宠儿.jpg)**|
 
 <!-- gallery_end -->
 
