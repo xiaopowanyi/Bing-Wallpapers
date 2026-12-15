@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2026-12-15 黑森林中的璀璨灯火|2026-12-14 观鸟爱好者集合|2026-12-13 身形虽小强健坚韧|
+|2026-12-16 白雪与山辉|2026-12-15 黑森林中的璀璨灯火|2026-12-14 观鸟爱好者集合|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2026/12/20261215_黑森林中的璀璨灯火.jpg" width="300"> | <img src="Basics/2026/12/20261214_观鸟爱好者集合.jpg" width="300"> | <img src="Basics/2026/12/20261213_身形虽小强健坚韧.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261215_黑森林中的璀璨灯火.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261214_观鸟爱好者集合.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261213_身形虽小强健坚韧.jpg)**|
+| <img src="Basics/2026/12/20261216_白雪与山辉.jpg" width="300"> | <img src="Basics/2026/12/20261215_黑森林中的璀璨灯火.jpg" width="300"> | <img src="Basics/2026/12/20261214_观鸟爱好者集合.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261216_白雪与山辉.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261215_黑森林中的璀璨灯火.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261214_观鸟爱好者集合.jpg)**|
 
 <!-- gallery_end -->
 
