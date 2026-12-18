@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2026-12-17 沿途皆是风景|2026-12-16 白雪与山辉|2026-12-15 黑森林中的璀璨灯火|
+|2026-12-18 灵感闪耀的光芒|2026-12-17 沿途皆是风景|2026-12-16 白雪与山辉|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2026/12/20261217_沿途皆是风景.jpg" width="300"> | <img src="Basics/2026/12/20261216_白雪与山辉.jpg" width="300"> | <img src="Basics/2026/12/20261215_黑森林中的璀璨灯火.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261217_沿途皆是风景.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261216_白雪与山辉.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261215_黑森林中的璀璨灯火.jpg)**|
+| <img src="Basics/2026/12/20261218_灵感闪耀的光芒.jpg" width="300"> | <img src="Basics/2026/12/20261217_沿途皆是风景.jpg" width="300"> | <img src="Basics/2026/12/20261216_白雪与山辉.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261218_灵感闪耀的光芒.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261217_沿途皆是风景.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261216_白雪与山辉.jpg)**|
 
 <!-- gallery_end -->
 
