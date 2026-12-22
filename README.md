@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2026-12-21 班夫的美景|2026-12-20 温暖极夜|2026-12-19 黑白相映的冬天|
+|2026-12-22 最长之夜的金色光芒|2026-12-21 班夫的美景|2026-12-20 温暖极夜|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2026/12/20261221_班夫的美景.jpg" width="300"> | <img src="Basics/2026/12/20261220_温暖极夜.jpg" width="300"> | <img src="Basics/2026/12/20261219_黑白相映的冬天.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261221_班夫的美景.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261220_温暖极夜.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261219_黑白相映的冬天.jpg)**|
+| <img src="Basics/2026/12/20261222_最长之夜的金色光芒.jpg" width="300"> | <img src="Basics/2026/12/20261221_班夫的美景.jpg" width="300"> | <img src="Basics/2026/12/20261220_温暖极夜.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261222_最长之夜的金色光芒.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261221_班夫的美景.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261220_温暖极夜.jpg)**|
 
 <!-- gallery_end -->
 
