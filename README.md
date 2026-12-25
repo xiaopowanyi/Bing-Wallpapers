@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2026-12-24 圣诞节前夜|2026-12-23 披上璀璨灯饰|2026-12-22 最长之夜的金色光芒|
+|2026-12-25 节日快乐|2026-12-24 圣诞节前夜|2026-12-23 披上璀璨灯饰|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2026/12/20261224_圣诞节前夜.jpg" width="300"> | <img src="Basics/2026/12/20261223_披上璀璨灯饰.jpg" width="300"> | <img src="Basics/2026/12/20261222_最长之夜的金色光芒.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261224_圣诞节前夜.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261223_披上璀璨灯饰.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261222_最长之夜的金色光芒.jpg)**|
+| <img src="Basics/2026/12/20261225_节日快乐.jpg" width="300"> | <img src="Basics/2026/12/20261224_圣诞节前夜.jpg" width="300"> | <img src="Basics/2026/12/20261223_披上璀璨灯饰.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261225_节日快乐.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261224_圣诞节前夜.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261223_披上璀璨灯饰.jpg)**|
 
 <!-- gallery_end -->
 
