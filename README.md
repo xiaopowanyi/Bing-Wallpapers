@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2026-12-26 去户外透透气|2026-12-25 节日快乐|2026-12-24 圣诞节前夜|
+|2026-12-27 冰山诞生的地方|2026-12-26 去户外透透气|2026-12-25 节日快乐|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2026/12/20261226_去户外透透气.jpg" width="300"> | <img src="Basics/2026/12/20261225_节日快乐.jpg" width="300"> | <img src="Basics/2026/12/20261224_圣诞节前夜.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261226_去户外透透气.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261225_节日快乐.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261224_圣诞节前夜.jpg)**|
+| <img src="Basics/2026/12/20261227_冰山诞生的地方.jpg" width="300"> | <img src="Basics/2026/12/20261226_去户外透透气.jpg" width="300"> | <img src="Basics/2026/12/20261225_节日快乐.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261227_冰山诞生的地方.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261226_去户外透透气.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261225_节日快乐.jpg)**|
 
 <!-- gallery_end -->
 
