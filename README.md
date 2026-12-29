@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2026-12-28 砂岩上的雕刻|2026-12-27 冰山诞生的地方|2026-12-26 去户外透透气|
+|2026-12-29 初尝巧克力山|2026-12-28 砂岩上的雕刻|2026-12-27 冰山诞生的地方|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2026/12/20261228_砂岩上的雕刻.jpg" width="300"> | <img src="Basics/2026/12/20261227_冰山诞生的地方.jpg" width="300"> | <img src="Basics/2026/12/20261226_去户外透透气.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261228_砂岩上的雕刻.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261227_冰山诞生的地方.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261226_去户外透透气.jpg)**|
+| <img src="Basics/2026/12/20261229_初尝巧克力山.jpg" width="300"> | <img src="Basics/2026/12/20261228_砂岩上的雕刻.jpg" width="300"> | <img src="Basics/2026/12/20261227_冰山诞生的地方.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261229_初尝巧克力山.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261228_砂岩上的雕刻.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261227_冰山诞生的地方.jpg)**|
 
 <!-- gallery_end -->
 
