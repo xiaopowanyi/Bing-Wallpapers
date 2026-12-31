@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2026-12-30 云端堡垒|2026-12-29 初尝巧克力山|2026-12-28 砂岩上的雕刻|
+|2026-12-31 再见2026|2026-12-30 云端堡垒|2026-12-29 初尝巧克力山|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2026/12/20261230_云端堡垒.jpg" width="300"> | <img src="Basics/2026/12/20261229_初尝巧克力山.jpg" width="300"> | <img src="Basics/2026/12/20261228_砂岩上的雕刻.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261230_云端堡垒.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261229_初尝巧克力山.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261228_砂岩上的雕刻.jpg)**|
+| <img src="Basics/2026/12/20261231_再见2026.jpg" width="300"> | <img src="Basics/2026/12/20261230_云端堡垒.jpg" width="300"> | <img src="Basics/2026/12/20261229_初尝巧克力山.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261231_再见2026.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261230_云端堡垒.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261229_初尝巧克力山.jpg)**|
 
 <!-- gallery_end -->
 
