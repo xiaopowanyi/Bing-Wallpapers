@@ -12,10 +12,10 @@
 <!-- gallery_start -->
 ## 🌟 最新壁纸
 
-|2027-01-01 新年小憩|2026-12-31 再见2026|2026-12-30 云端堡垒|
+|2027-01-02 群峰挺立湖光映照|2027-01-01 新年小憩|2026-12-31 再见2026|
 | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
-| <img src="Basics/2027/01/20270101_新年小憩.jpg" width="300"> | <img src="Basics/2026/12/20261231_再见2026.jpg" width="300"> | <img src="Basics/2026/12/20261230_云端堡垒.jpg" width="300"> |
-|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2027/01/20270101_新年小憩.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261231_再见2026.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261230_云端堡垒.jpg)**|
+| <img src="Basics/2027/01/20270102_群峰挺立湖光映照.jpg" width="300"> | <img src="Basics/2027/01/20270101_新年小憩.jpg" width="300"> | <img src="Basics/2026/12/20261231_再见2026.jpg" width="300"> |
+|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2027/01/20270102_群峰挺立湖光映照.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2027/01/20270101_新年小憩.jpg)**|**[UHD 原图下载](https://raw.githubusercontent.com/xiaopowanyi/Bing-Wallpapers/refs/heads/main/Basics/2026/12/20261231_再见2026.jpg)**|
 
 <!-- gallery_end -->
 
